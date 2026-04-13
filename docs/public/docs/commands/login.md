@@ -6,7 +6,7 @@ Authenticate with Proton Pass and establish a session.
 
 ```bash
 pass-cli login [--interactive]
-pass-cli login --personal-access-token <TOKEN>
+pass-cli login --pat <TOKEN>
 ```
 
 ## Description
@@ -162,7 +162,7 @@ PROTON_PASS_PERSONAL_ACCESS_TOKEN=pst_xxxx...xxxx::TOKENKEY pass-cli login
 **Via command-line flag:**
 
 ```bash
-pass-cli login --personal-access-token "pst_xxxx...xxxx::TOKENKEY"
+pass-cli login --pat "pst_xxxx...xxxx::TOKENKEY"
 ```
 
 Once logged in, the session works like any other. Run `pass-cli info` to verify it. It will show the token name under "Personal Access Token" instead of a user email.

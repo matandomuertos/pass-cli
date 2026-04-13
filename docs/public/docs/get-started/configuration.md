@@ -39,7 +39,7 @@ This keeps the token out of your shell history and is the easiest option for aut
 **Via command-line flag:**
 
 ```bash
-pass-cli login --personal-access-token "pst_xxxx...xxxx::TOKENKEY"
+pass-cli login --pat "pst_xxxx...xxxx::TOKENKEY"
 ```
 
 Once logged in, the CLI behaves normally. Commands like `pass-cli info` will show the token name under "Personal Access Token" instead of a user email.
@@ -113,10 +113,10 @@ If you have a desktop environment with a Secret Service provider (e.g. GNOME Key
 export PROTON_PASS_LINUX_KEYRING=dbus
 ```
 
-| Value | Backend | Persists across reboots | Requires D-Bus |
-|-------|---------|------------------------|----------------|
-| `kernel` (default) | Kernel key retention service | No | No |
-| `dbus` | D-Bus Secret Service (e.g. GNOME Keyring) | Yes | Yes |
+| Value              | Backend                                   | Persists across reboots | Requires D-Bus |
+| ------------------ | ----------------------------------------- | ----------------------- | -------------- |
+| `kernel` (default) | Kernel key retention service              | No                      | No             |
+| `dbus`             | D-Bus Secret Service (e.g. GNOME Keyring) | Yes                     | Yes            |
 
 When `dbus` is set and the Secret Service is unavailable or locked (e.g. the GNOME Keyring has not been unlocked yet), the CLI will fail with an error rather than falling back silently. Unlock your desktop session first, then retry.
 
